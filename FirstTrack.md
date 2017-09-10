@@ -79,6 +79,151 @@ Now you should have two objects:
 
 The BT10 is not sync because of the fact that we are not connected to any command station!
 
+Activate the **Dry Run Mode** again.
+
+## Step 5: Analyze the Trackplan (i.e. Routes and Block Routes)
+
+RailwayEssential does support you to find any possible route between blocks. Only one train is allowed to cruise between two blocks.
+
+Crossing routes are analyzed as well during automode. Two blocks can be connected by more than one route, and when they are cross each other only one train can be within these crossing routes, because of safety!
+
+Click **File** --> **Analyze** --> **Routes**.
+
+Two routes will be found:
+
+1. **#1: Block#1 -> Block#2** and
+2. **#2: Block#2 -> Block#1**
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode4.png)
+
+In case you were connected to the command station and on the routes were any switches, you can directly test the switches by using the context menu: **Right Mouse-click** --> **Force Switches**.
+
+Please do a double click on one these routes. The selected route will be highlighted within the designer.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode5.png)
+
+**ESC** or **Right Mouse-click** --> **Reset Route** will stop the highlighting.
+
+Please save the project.
+
+## Step 6: Configure S88 Sensors
+
+Switch to edit mode of the designer. Enable the **Object Edit** mode:
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode6.png) 
+
+Select one of the sensors, a configuration tab will be show up.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode7.png) 
+
+Switch to the **S88** tab.
+
+The combobox on the left-hand side will provide the available S88-objects, the second combobox allows you to set the S88-pin which should be visualized by the trackplan.
+
+Pins start with the index **1** to the maximum possible value **16** (i.e. information will be provided your command station when they are registered).
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode8.png)
+
+Click **Apply** after configuring a sensor. 
+
+Repeat this for any sensor.
+
+Please save the project.
+
+The configuration of the S88-objects will be serialized within the file **TrackWeaving.json** within the project directory. A valid configuration looks like this:
+```json
+[ {
+    "type": "S88", "setup": { 
+      "objectId": 100, "pin": 4, "visuX": 13, "visuY": 2,
+      "invertSwitch": false, "fncToggle": false,
+      "startFncTypes": [], "stopFncTypes": []
+    }
+  }, {
+    "type": "S88", "setup": {
+      "objectId": 100, "pin": 1, "visuX": 6, "visuY": 2,
+      "invertSwitch": false, "fncToggle": false,
+      "startFncTypes": [], "stopFncTypes": []
+    }
+  }, {
+    "type": "S88", "setup": {
+      "objectId": 100, "pin": 2, "visuX": 6, "visuY": 5,
+      "invertSwitch": false, "fncToggle": false,
+      "startFncTypes": [], "stopFncTypes": []
+    }
+  }, {
+    "type": "S88", "setup": {
+      "objectId": 100, "pin": 3, "visuX": 13, "visuY": 5,
+      "invertSwitch": false, "fncToggle": false,
+      "startFncTypes": [], "stopFncTypes": []
+    }
+  } ]
+```
+
+## Step 7: Configure Blocks (i.e. assign S88-events)
+
+With **Object Edit** mode enabled, select a block.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode9.png)
+
+Switch to the "Blocks" tab.
+
+The block events are based on Rocrail's approach. Rocrail has a set of event classifiers, e.g. "enter" or "in". In RailwayEssential **enter** signals entering a Block area, which means that the speed of a locomotive is decreased to a specific value. The event **in** will stop the locomotive crusing on the route between two blocks.
+
+Based on these information any block must have event assignments. We set up the following configuration:
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode10.png)
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode11.png)
+
+Please save the project.
+
+## Step 8: Assign a Locomotive to a Block
+
+Use the combobox **Current Locomotive** on the tab **Blocks** to assign a locomotive to the selected block.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode12.png)
+
+Disable the edit mode
+
+## Step 9: Autoplay (simulate the trackplan)
+
+Now you are ready to play(!!)
+
+- click **Command Station** --> **Autoplay**
+
+The indicator will change:
+
+![RailwayEssential Designer Controls](images/tutorial01/autoplaystate.png)
+
+After few seconds the track will visualize a route which the locomotive **BR10** will take. The target block will be highlighted with the name of the **BR10**.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode13.png)
+
+Click **Sensor#1**, as you can see the color will change to red. As well the **Object Explorer** provide the new state.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode14.png)
+
+Because of the fact, that **Sensor#1** is configured for **in** events on the other route, nothing will happen. You can just disable the sensor again.
+
+Open the **Autoplay Log**, click **View** --> **Autoplay Log** and check the output.
+
+Please click **Sensor#2**. As you can see in the log, the locomotive speed is changing:
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode15.png)
+
+Please click **Sensor#2** again to disable the sensor and click **Sensor#3** for enabling it. The locomotive will stop, the next route will be highlighted.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode16.png)
+
+## Step 10: Real Run Mode :-)
+
+Just build up the circle in real.
+
+Connect to your command station and start.
+
+The network information can be set within the **Properties** window. Click **Command Station** --> **Properties**.
+
+![RailwayEssential Designer Controls](images/tutorial01/properties0.png)
 
 ### Appendix
 
