@@ -1,2 +1,1 @@
-* [en] First step tutorials will be provided soon.
-* [de] In Kürze folgt eine Step-by-Step Einstiegseinleitung.
+* Create your first Track [First Track](https://github.com/cbries/railwayessential/wiki/FirstTrack)
