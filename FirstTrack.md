@@ -1,8 +1,43 @@
 # First Track
 
-In this Tutorial we will create a first RailwayEssential projects with a small circle, two blocks and one train. 
+In this Tutorial we will create a first RailwayEssential project with a small circle, two blocks and one train. 
 
-## Step 1
+## Step 1: Start RailwayEssential
+
 Just start RailwayEssential by clicking the Desktop icon. Following window will be shown.
 
 ![RailwayEssential Main](images/tutorial01/main0.png)
+
+## Step 2: Create Project
+
+- Click **"File"** -> **"New Project..."**
+- Select a target directory, e.g. **"C:\Users\\{YOURNAME\}\Desktop\Tutorials"**, the default project name will be **"Project\{NUMBER\}.railwayprj"**
+- Click **Save**
+
+![RailwayEssential New project...](images/tutorial01/newproject0.png)
+
+Your first project has been generated, the track designer with the track **"S#1"** is opened automatically.
+
+![RailwayEssential Main](images/tutorial01/main1.png)
+
+On the left-hand side the **Object Explorer** provides a default list of track objects which provides information about your Model Railway, e.g. a list of Locomotives which are registered within your command station.
+
+The designer is a Cef-sharp based view of your railway track. On top their are control for editing.
+
+![RailwayEssential Designer Controls](images/tutorial01/designerctrls0.png)
+
+From left to right:
+
+- toggles the edit state of the designer
+- reset zoom to default, i.e. 100%
+- Zoom-Out
+- Zoom-In
+- enable adding of track controls
+- enable moving of track controls by use of the computer mouse
+- enable rotating of track controls by clicking them by use of the computer mouse
+- enable removing of track controls
+- enable **Object Edit** of switches, blocks, signals, etc.pp.
+
+## Step 3
+
+...

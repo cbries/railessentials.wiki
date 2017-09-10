@@ -14,7 +14,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{C00556
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tutorial01", "tutorial01", "{C9BE0904-FAD5-49CC-B51B-A587A3029309}"
 	ProjectSection(SolutionItems) = preProject
+		images\tutorial01\designerctrls0.png = images\tutorial01\designerctrls0.png
+		images\tutorial01\main0.greenshot = images\tutorial01\main0.greenshot
 		images\tutorial01\main0.png = images\tutorial01\main0.png
+		images\tutorial01\main1.png = images\tutorial01\main1.png
+		images\tutorial01\newproject0.png = images\tutorial01\newproject0.png
 	EndProjectSection
 EndProject
 Global
