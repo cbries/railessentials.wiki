@@ -48,12 +48,44 @@ The indicator on the right-hand side will change:
 
 ![RailwayEssential Designer Controls](images/tutorial01/dryrunstate.png) 
 
-### Live Mode
+This enables the edit mode of the designer (i.e. the button to toggle the edit mode is clickable):
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode0.png) 
+
+Just click it and the designer will provide a grid and additional comboboxes for selecting track objects which are allowed to add.
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode1.png) 
+
+Just play around and create a plan like this:
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode2.png) 
+
+Save the project: **File** --> **Save**
+
+## Step 4: Provide Objects
+
+Because we are in **Dry Run Mode** we have to provide Objects manually. Please open the project directory by clicking **Project** --> **Show Project Directory** and overwrite the file **TrackObjects.json** by the following file in RailwayEssential's GitHub master.
+
+[TrackObjects.json file, approx. 267 KB](https://raw.githubusercontent.com/cbries/railwayessential/master/RailwayEssentialMdi/Testprojekte/SingleCircle/TrackObjects.json)
+
+Please close and reopen the project.
+
+Now you should have two objects:
+
+1. the Locomotive BR10
+2. a single S88 bus member
+
+![RailwayEssential Designer Controls](images/tutorial01/editmode3.png) 
+
+The BT10 is not sync because of the fact that we are not connected to any command station!
+
+
+### Appendix
+
+##### Live Mode
 
 Within the live mode you are connected to your command station and can start/stop any locomotive, can change switch directions, etc.pp. Be careful, wrong setup steps in live mode can damage your stuff. We strongly advice you to work in **Dry Run Mode** because of safety reasons.
 
-### Dry Run Mode (i.e. Simulation)
+##### Dry Run Mode (i.e. Simulation)
 
 The dry run mode is like the live mode but any command to the command station is just logged instead of sending them to control something. 
-
-
