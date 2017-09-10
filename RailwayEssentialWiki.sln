@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26730.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{4616724F-E91D-4A6D-8CA0-F68AEB7D3B42}"
+	ProjectSection(SolutionItems) = preProject
+		FirstTrack.md = FirstTrack.md
+		RailwayEssential-Information.md = RailwayEssential-Information.md
+		Tutorials.md = Tutorials.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{C00556E0-0417-4A0A-8C87-3876B6CABCA2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tutorial01", "tutorial01", "{C9BE0904-FAD5-49CC-B51B-A587A3029309}"
+	ProjectSection(SolutionItems) = preProject
+		images\tutorial01\main0.png = images\tutorial01\main0.png
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C9BE0904-FAD5-49CC-B51B-A587A3029309} = {C00556E0-0417-4A0A-8C87-3876B6CABCA2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1EC2CCE-4B1F-4D47-8659-85A2F44D352F}
+	EndGlobalSection
+EndGlobal
