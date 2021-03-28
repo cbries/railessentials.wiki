@@ -4,7 +4,7 @@ After installing `RailEssentials` the program data are provided in `C:\Users\[YO
 
 ## GitHub repository
 
-This functionality has been created outside of the `RailEssentials` project but has been fully added to it. Feel free to use the standalone repository of this software componente: [GitHub Repository](https://github.com/cbries/videoStreamServer).
+This functionality has been created outside of the `RailEssentials` project but has been fully added to it. Feel free to use the standalone repository of this software component: [GitHub Repository](https://github.com/cbries/videoStreamServer).
 
 ## Configuration
 
