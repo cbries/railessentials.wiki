@@ -21,7 +21,10 @@ If they are not additional locked, any following train can enter `BK_4` and the 
 
 ## Adding/Setup Additional Blocks to Lock
 
-In the `[install dir]\Workspaces\[your workspace]` the file `fbevents.json` must be modified. A web ui way does not exist in the moment, just ignore to plan a model railway with such a situation (this would be the best solution).
+In the `[install dir]\Workspaces\[your workspace]` the file `fbevents.json` must be modified. 
+Adding additional blocks for lock can be achieved via the web ui, i.e. just open the `Blocks/S88/Signals` dialog and expand one of the blocks, as seen in the following screenshot:
+
+![Scenario 006](https://raw.githubusercontent.com/cbries/railessentials/master/docs/assets/img/routing-additional-locks/006.png)
 
 `AdditionalBlockLocks` is an array for adding block identifiers (without `[+]` or `[-]`) which are locked when the block is reached by any locomotive. All blocks have the attribute `LockedByBlock` which is filled with the block identifier (without `[+]` or `[-]`) which has locked the block. During `AutoMode` all target blocks of the individual routes will check this attribute, and if set, they routes are filtered out.
 
