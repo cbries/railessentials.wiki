@@ -2,6 +2,10 @@
 
 After installing `RailEssentials` the program data are provided in `C:\Users\[YOUR USERNAME]\AppData\Local\Programs\RailEssentials`. This directory contains the server and web components. In addition an own small webcam/video stream application is uncluded `videoStreamServer`.
 
+## GitHub repository
+
+This functionality has been created outside of the `RailEssentials` project but has been fully added to it. Feel free to use the standalone repository of this software componente: [GitHub Repository](https://github.com/cbries/videoStreamServer).
+
 ## Configuration
 
 Open the file `videoStreamServer\videoStreamServer.json` in your editor of choice. 
