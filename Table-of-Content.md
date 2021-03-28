@@ -4,3 +4,4 @@
 - [Adding Locomotive Images Photos](Adding-Locomotive-Images-Photos)
 - [Import RocRail plan.xml](Import-RocRail-plan.xml)
 - [Adding Signals to Routes used in AutoMode](Adding-Signals-to-Routes-used-in-AutoMode)
+- [Lock Additional Blocks during Locomotive Traveling(Lock-Additional-Blocks-during-Locomotive-Traveling)
