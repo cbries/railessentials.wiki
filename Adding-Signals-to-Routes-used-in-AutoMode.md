@@ -6,7 +6,7 @@ This support has been started with [Feature #55](https://github.com/cbries/raile
 
 The relevant attributes are `OnStart` and `OnStop`.
 
-**NOTE** `OnStop` has to be implemented, but it is currently not needed for my own model railway and I can not fully test that functionality.
+**NOTE** `OnStop` has to be implemented, but it is currently not needed for my own model railway and I could not fully test that functionality. Said this, the `OnStop` is just added to `reserve` that name.
 
 ```json
 {
