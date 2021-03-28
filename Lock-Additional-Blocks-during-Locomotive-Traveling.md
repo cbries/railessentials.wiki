@@ -5,6 +5,13 @@ When one of the locomotives `74 854 DB` or `BR10` start to travel the whole rout
 
 ![Scenario 001](https://raw.githubusercontent.com/cbries/railessentials/master/docs/assets/img/routing-additional-locks/001.png)
 
+## Example Workspace 
+
+The example workspace is available in `[install dir]\Workspaces` [GitHub](https://github.com/cbries/railessentials/tree/master/Workspaces/FbExtraLock).
+To load this plan, just use the available `Workspace` functionality:
+
+![Scenario 005](https://raw.githubusercontent.com/cbries/railessentials/master/docs/assets/img/routing-additional-locks/005.png)
+
 ## Additional Blocks to Lock
 
 - When `BK_1` is reached, `BK_4` should be locked as well.
