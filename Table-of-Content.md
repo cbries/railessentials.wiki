@@ -5,4 +5,4 @@
 - [Import RocRail plan.xml](Import-RocRail-plan.xml)
 - [Adding Signals to Routes used in AutoMode](Adding-Signals-to-Routes-used-in-AutoMode)
 - [Lock Additional Blocks during Locomotive Traveling](Lock-Additional-Blocks-during-Locomotive-Traveling)
-- [Group Buttons or Output](Group Buttons or Output)
+- [Group Buttons or Output](Group-Buttons-or-Output)
