@@ -1,56 +1,70 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.26730.12
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31025.218
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{4616724F-E91D-4A6D-8CA0-F68AEB7D3B42}"
 	ProjectSection(SolutionItems) = preProject
-		FirstTrack.md = FirstTrack.md
-		RailwayEssential-Information.md = RailwayEssential-Information.md
-		Tutorials.md = Tutorials.md
+		Adding-Locomotive-Images-Photos.md = Adding-Locomotive-Images-Photos.md
+		Adding-Signals-to-Routes-used-in-AutoMode.md = Adding-Signals-to-Routes-used-in-AutoMode.md
+		Group-Buttons-or-Output.md = Group-Buttons-or-Output.md
+		Home.md = Home.md
+		Import-RocRail-plan.xml.md = Import-RocRail-plan.xml.md
+		Lock-Additional-Blocks-during-Locomotive-Traveling.md = Lock-Additional-Blocks-during-Locomotive-Traveling.md
+		RailEssentials'-WebCam-Video-Surveilance-for-Fiddle-Yards.md = RailEssentials'-WebCam-Video-Surveilance-for-Fiddle-Yards.md
+		Table-of-Content.md = Table-of-Content.md
+		Tutorial-Welcome.md = Tutorial-Welcome.md
 	EndProjectSection
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{C00556E0-0417-4A0A-8C87-3876B6CABCA2}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tutorial01", "tutorial01", "{C9BE0904-FAD5-49CC-B51B-A587A3029309}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "assets", "assets", "{CF1799DC-0D78-440E-A517-4E7153E0B6F9}"
 	ProjectSection(SolutionItems) = preProject
-		images\tutorial01\autoplaystate.png = images\tutorial01\autoplaystate.png
-		images\tutorial01\designerctrls0.png = images\tutorial01\designerctrls0.png
-		images\tutorial01\dryrunstate.png = images\tutorial01\dryrunstate.png
-		images\tutorial01\editmode0.png = images\tutorial01\editmode0.png
-		images\tutorial01\editmode1.png = images\tutorial01\editmode1.png
-		images\tutorial01\editmode10.greenshot = images\tutorial01\editmode10.greenshot
-		images\tutorial01\editmode10.png = images\tutorial01\editmode10.png
-		images\tutorial01\editmode11.greenshot = images\tutorial01\editmode11.greenshot
-		images\tutorial01\editmode11.png = images\tutorial01\editmode11.png
-		images\tutorial01\editmode12.greenshot = images\tutorial01\editmode12.greenshot
-		images\tutorial01\editmode12.png = images\tutorial01\editmode12.png
-		images\tutorial01\editmode13.png = images\tutorial01\editmode13.png
-		images\tutorial01\editmode14.greenshot = images\tutorial01\editmode14.greenshot
-		images\tutorial01\editmode14.png = images\tutorial01\editmode14.png
-		images\tutorial01\editmode15.greenshot = images\tutorial01\editmode15.greenshot
-		images\tutorial01\editmode15.png = images\tutorial01\editmode15.png
-		images\tutorial01\editmode16.greenshot = images\tutorial01\editmode16.greenshot
-		images\tutorial01\editmode16.png = images\tutorial01\editmode16.png
-		images\tutorial01\editmode2.png = images\tutorial01\editmode2.png
-		images\tutorial01\editmode3.png = images\tutorial01\editmode3.png
-		images\tutorial01\editmode4.greenshot = images\tutorial01\editmode4.greenshot
-		images\tutorial01\editmode4.png = images\tutorial01\editmode4.png
-		images\tutorial01\editmode5.greenshot = images\tutorial01\editmode5.greenshot
-		images\tutorial01\editmode5.png = images\tutorial01\editmode5.png
-		images\tutorial01\editmode6.greenshot = images\tutorial01\editmode6.greenshot
-		images\tutorial01\editmode6.png = images\tutorial01\editmode6.png
-		images\tutorial01\editmode7.greenshot = images\tutorial01\editmode7.greenshot
-		images\tutorial01\editmode7.png = images\tutorial01\editmode7.png
-		images\tutorial01\editmode8.greenshot = images\tutorial01\editmode8.greenshot
-		images\tutorial01\editmode8.png = images\tutorial01\editmode8.png
-		images\tutorial01\editmode9.greenshot = images\tutorial01\editmode9.greenshot
-		images\tutorial01\editmode9.png = images\tutorial01\editmode9.png
-		images\tutorial01\main0.greenshot = images\tutorial01\main0.greenshot
-		images\tutorial01\main0.png = images\tutorial01\main0.png
-		images\tutorial01\main1.png = images\tutorial01\main1.png
-		images\tutorial01\newproject0.png = images\tutorial01\newproject0.png
-		images\tutorial01\properties0.png = images\tutorial01\properties0.png
+		assets\01-fileList.png = assets\01-fileList.png
+		assets\02-iconDesktop.png = assets\02-iconDesktop.png
+		assets\03-command.png = assets\03-command.png
+		assets\04-firstView.png = assets\04-firstView.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "accessories", "accessories", "{D3C87690-C2B7-4D22-A93D-CA70CE8DF383}"
+	ProjectSection(SolutionItems) = preProject
+		assets\accessories\01.png = assets\accessories\01.png
+		assets\accessories\02.png = assets\accessories\02.png
+		assets\accessories\03.png = assets\accessories\03.png
+		assets\accessories\04.png = assets\accessories\04.png
+		assets\accessories\Accessory01.gif = assets\accessories\Accessory01.gif
+		assets\accessories\Accessory01.stg = assets\accessories\Accessory01.stg
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "layout", "layout", "{D519B767-2DCC-44AE-A7ED-63C5A2EB3E8E}"
+	ProjectSection(SolutionItems) = preProject
+		assets\layout\01.png = assets\layout\01.png
+		assets\layout\02.png = assets\layout\02.png
+		assets\layout\Layout01.gif = assets\layout\Layout01.gif
+		assets\layout\Layout01.stg = assets\layout\Layout01.stg
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "locomotives", "locomotives", "{2D66523B-A174-4A78-815E-2C548F56C5E3}"
+	ProjectSection(SolutionItems) = preProject
+		assets\locomotives\01.png = assets\locomotives\01.png
+		assets\locomotives\02.png = assets\locomotives\02.png
+		assets\locomotives\03.png = assets\locomotives\03.png
+		assets\locomotives\04.png = assets\locomotives\04.png
+		assets\locomotives\Locomotives01.gif = assets\locomotives\Locomotives01.gif
+		assets\locomotives\Locomotives01.stg = assets\locomotives\Locomotives01.stg
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "routes", "routes", "{8485C67A-ACDA-43CB-8128-92C98FE8BA11}"
+	ProjectSection(SolutionItems) = preProject
+		assets\routes\01.png = assets\routes\01.png
+		assets\routes\02.png = assets\routes\02.png
+		assets\routes\03.png = assets\routes\03.png
+		assets\routes\04.png = assets\routes\04.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workspace", "workspace", "{568218CC-1DD7-4668-A293-780D068C7FF5}"
+	ProjectSection(SolutionItems) = preProject
+		assets\workspace\01.png = assets\workspace\01.png
+		assets\workspace\02.png = assets\workspace\02.png
+		assets\workspace\03.png = assets\workspace\03.png
 	EndProjectSection
 EndProject
 Global
@@ -58,7 +72,12 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{C9BE0904-FAD5-49CC-B51B-A587A3029309} = {C00556E0-0417-4A0A-8C87-3876B6CABCA2}
+		{CF1799DC-0D78-440E-A517-4E7153E0B6F9} = {4616724F-E91D-4A6D-8CA0-F68AEB7D3B42}
+		{D3C87690-C2B7-4D22-A93D-CA70CE8DF383} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
+		{D519B767-2DCC-44AE-A7ED-63C5A2EB3E8E} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
+		{2D66523B-A174-4A78-815E-2C548F56C5E3} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
+		{8485C67A-ACDA-43CB-8128-92C98FE8BA11} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
+		{568218CC-1DD7-4668-A293-780D068C7FF5} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A1EC2CCE-4B1F-4D47-8659-85A2F44D352F}
