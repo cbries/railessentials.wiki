@@ -7,11 +7,13 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 	ProjectSection(SolutionItems) = preProject
 		Adding-Locomotive-Images-Photos.md = Adding-Locomotive-Images-Photos.md
 		Adding-Signals-to-Routes-used-in-AutoMode.md = Adding-Signals-to-Routes-used-in-AutoMode.md
+		AutoMode-By-DragAndDrop.md = AutoMode-By-DragAndDrop.md
 		Group-Buttons-or-Output.md = Group-Buttons-or-Output.md
 		Home.md = Home.md
 		Import-RocRail-plan.xml.md = Import-RocRail-plan.xml.md
 		Lock-Additional-Blocks-during-Locomotive-Traveling.md = Lock-Additional-Blocks-during-Locomotive-Traveling.md
 		RailEssentials'-WebCam-Video-Surveilance-for-Fiddle-Yards.md = RailEssentials'-WebCam-Video-Surveilance-for-Fiddle-Yards.md
+		Report-of-Locomotives,-Accessories,-and-Sensors.md = Report-of-Locomotives,-Accessories,-and-Sensors.md
 		Table-of-Content.md = Table-of-Content.md
 		Tutorial-Welcome.md = Tutorial-Welcome.md
 	EndProjectSection
@@ -67,6 +69,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workspace", "workspace", "{
 		assets\workspace\03.png = assets\workspace\03.png
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "automode", "automode", "{3BDF1884-64B7-4910-8AF2-CA5E8FF11D7B}"
+	ProjectSection(SolutionItems) = preProject
+		assets\automode\AutoMode01.gif = assets\automode\AutoMode01.gif
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -78,6 +85,7 @@ Global
 		{2D66523B-A174-4A78-815E-2C548F56C5E3} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
 		{8485C67A-ACDA-43CB-8128-92C98FE8BA11} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
 		{568218CC-1DD7-4668-A293-780D068C7FF5} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
+		{3BDF1884-64B7-4910-8AF2-CA5E8FF11D7B} = {CF1799DC-0D78-440E-A517-4E7153E0B6F9}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A1EC2CCE-4B1F-4D47-8659-85A2F44D352F}
