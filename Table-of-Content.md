@@ -1,6 +1,7 @@
 # Topics
 
 - [Tutorial: Welcome](Tutorial-Welcome)
+- [AutoMode By DragAndDrop](AutoMode-By-DragAndDrop)
 - [WebCam/Video Surveilance for Fiddle Yards](RailEssentials'-WebCam-Video-Surveilance-for-Fiddle-Yards)
 - [Adding Locomotive Images Photos](Adding-Locomotive-Images-Photos)
 - [Import RocRail plan.xml](Import-RocRail-plan.xml)
